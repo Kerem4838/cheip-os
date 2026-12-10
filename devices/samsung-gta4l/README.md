@@ -7,7 +7,7 @@
 - SoC: Qualcomm Snapdragon 662 (SM6115), aarch64
 - GPU: Adreno 610 (freedreno / Turnip)
 - RAM: about 3 GB
-- Storage: 32 GB eMMC; no microSD slot
+- Storage: 32 GB eMMC
 
 ## Boot chain
 
